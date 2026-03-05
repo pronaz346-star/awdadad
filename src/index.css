@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&family=Playfair+Display:ital,wght@0,400;0,900;1,400&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-event-accent: #D946EF;
+  --color-event-primary: #4C1D95;
+  --color-event-dark: #0F051D;
+  --color-event-paper: #F5F5F0;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-event-dark)] text-white font-sans antialiased;
+    background-image: radial-gradient(circle at 50% -20%, #4C1D95 0%, #0F051D 60%);
+    background-attachment: fixed;
+  }
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  color: transparent;
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10;
+}
